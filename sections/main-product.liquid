@@ -247,10 +247,13 @@
                 {%- endif -%}
               {%- when 'sku' -%}
                 <div
+                  id="Sku-{{ section.id }}"
+                  role="status"
                   class="
                     product-sku
                     {% if sku == empty %}product-sku--empty{% endif %}
                   "
+                  {{ block.shopify_attributes }}
                 >
                   {{ 'products.product.sku_html' | t: sku: sku | strip_newlines }}
                 </div>
