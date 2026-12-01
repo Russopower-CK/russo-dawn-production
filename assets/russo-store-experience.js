@@ -3,10 +3,21 @@
 const PICKUP_LOCATIONS_KEY = 'russoPickupLocationsV2';
 const PICKUP_LOCATIONS_CACHE_TIME = 60 * 60 * 1000; // 1 hour
 const PREFERRED_STORE_KEY = 'russoPreferredStoreV2';
-const USER_LOCATION_KEY = 'russoUserLocationV2';
+const USER_LOCATION_KEY = 'russoUserLocationV3'; //change to force new storage on all sessions.
+const MAX_AUTO_STORE_DISTANCE_MILES = 25;
+
 // Fetch/cache pickup locations
 async function loadPickupLocations() {
   try {
+    // Prefer server-rendered locations if available
+    const serverLocations = window.pickupLocationsResponse?.data?.locations?.nodes;
+
+    if (Array.isArray(serverLocations) && serverLocations.length > 0) {
+      console.log('Using Server Locations');
+      return serverLocations;
+    }
+
+    console.log('No locations fetch them');
     let locations;
 
     const cachedData = localStorage.getItem(PICKUP_LOCATIONS_KEY);
@@ -57,9 +68,11 @@ function setCurrentUserLocation(lat, lng, source = null) {
     lat,
     lng,
     source,
+    expires: Date.now() + 1 * 24 * 60 * 60 * 1000, // 1 days
   };
 
   localStorage.setItem(USER_LOCATION_KEY, JSON.stringify(currentUserLocation));
+
   return currentUserLocation;
 }
 
@@ -67,12 +80,16 @@ function getCurrentUserLocation() {
   if (currentUserLocation) {
     return currentUserLocation;
   }
+
   try {
     const stored = localStorage.getItem(USER_LOCATION_KEY);
     if (!stored) return null;
 
     const location = JSON.parse(stored);
-
+    if (location.expires && Date.now() > location.expires) {
+      localStorage.removeItem(USER_LOCATION_KEY);
+      return null;
+    }
     if (typeof location?.lat !== 'number' || typeof location?.lng !== 'number') {
       return null;
     }
@@ -88,7 +105,7 @@ function getCurrentUserLocation() {
 // Get approximate connection location for initial store selection
 async function getGeoIpLocation() {
   try {
-    const response = await fetch('/apps/russoAPI/geoip');
+    const response = await fetch('https://cf.eprdistribution.com/geoip');
 
     if (!response.ok) {
       throw new Error(`GeoIP request failed: ${response.status}`);
@@ -145,7 +162,10 @@ function findClosestStore(locations, lat, lng) {
     }
   });
 
-  return closestStore;
+  return {
+    store: closestStore,
+    distance: closestDistance,
+  };
 }
 
 // Update all store selector labels
@@ -186,7 +206,7 @@ async function updatePreferredStoreCartAttributes(store) {
 }
 
 // Set the preferred store everywhere client-side
-function setPreferredStore(store) {
+async function setPreferredStore(store) {
   if (!store?.id || !store?.name) return;
 
   const preferredStore = {
@@ -198,14 +218,15 @@ function setPreferredStore(store) {
 
   updateStoreSelectorLabel(preferredStore);
   updatePreferredStoreCartAttributes(preferredStore);
-  // Refresh any pickup availability already loaded on the page
-  if (typeof renderPickupAvailability === 'function') {
+
+  if (typeof loadPickupInventory === 'function' && typeof renderPickupAvailability === 'function') {
+    await loadPickupInventory();
     renderPickupAvailability();
   }
 }
 
 // Get the currently selected preferred store
-function getPreferredStore() {
+window.getPreferredStore = function () {
   try {
     const stored = localStorage.getItem(PREFERRED_STORE_KEY);
     return stored ? JSON.parse(stored) : null;
@@ -213,7 +234,7 @@ function getPreferredStore() {
     console.error('Unable to read preferred store:', error);
     return null;
   }
-}
+};
 
 // Make sure the current Shopify cart attributes match the preferred store
 async function syncPreferredStoreToCart(store) {
@@ -243,13 +264,31 @@ async function syncPreferredStoreToCart(store) {
   }
 }
 
+window.isBotAgent = function () {
+  const userAgent = navigator.userAgent.toLowerCase();
+
+  return [
+    'googlebot',
+    'bingbot',
+    'storebot',
+    'google-inspectiontool',
+    'duckduckbot',
+    'yandexbot',
+    'baiduspider',
+    'applebot',
+  ].some((bot) => userAgent.includes(bot));
+};
+
 // Full initialization of store experience
 async function initStoreExperience() {
+  if (window.isBotAgent()) return;
+
   const locations = await loadPickupLocations();
 
-  if (!locations.length) return; // Restore the user's saved reference location first.
-  // If none exists yet, initialize it from GeoIP and save it.
+  if (!locations.length) return;
 
+  // Restore the user's saved reference location first.
+  // If none exists yet, initialize it from GeoIP and save it.
   let userLocation = getCurrentUserLocation();
 
   if (!userLocation) {
@@ -262,16 +301,18 @@ async function initStoreExperience() {
   if (preferredStore) {
     updateStoreSelectorLabel(preferredStore); // Cart attributes can disappear when the cart changes/reset,
     // so make sure they still match the locally saved preference.
-
     await syncPreferredStoreToCart(preferredStore);
     return;
   } // No preferred store yet. Use the current reference location
   // to automatically choose the closest store.
-
   if (!userLocation) return;
-  preferredStore = findClosestStore(locations, userLocation.lat, userLocation.lng);
-  if (preferredStore) {
-    setPreferredStore(preferredStore);
+
+  const closestStore = findClosestStore(locations, userLocation.lat, userLocation.lng);
+
+  // Only automatically select a store when it is within X miles.
+  // Manual store selection remains unrestricted.
+  if (closestStore.store && closestStore.distance <= MAX_AUTO_STORE_DISTANCE_MILES) {
+    setPreferredStore(closestStore.store);
   }
 }
 

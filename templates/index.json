@@ -12,32 +12,15 @@
     "slideshow_9myT39": {
       "type": "slideshow",
       "blocks": {
-        "slide_rc3f4z": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/WinterCatalog-Drop-Edit.jpg",
-            "image_overlay_opacity": 30,
-            "heading": "<strong>The Wait Is Over!</strong>",
-            "heading_size": "h1",
-            "subheading": "The Russo 2026 Winter Catalog is now available! Click below to download!",
-            "button_label": "WINTER CATALOG",
-            "link": "https://indd.adobe.com/view/aae3322a-4014-402b-b8c2-7f1e425b59f0",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
         "slide_K76BnM": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/JBP_ECHO_RHC2_HIGH-1750_8ac8c236-608f-4820-8ec3-ee7016c44ee2.jpg",
             "image_overlay_opacity": 40,
             "heading": "<strong>Echo National Sales Event!</strong>",
             "heading_size": "h1",
-            "subheading": "Save up to $100 on Select Power Equipment! | Now thru Nov. 16, 2026",
+            "subheading": "Save up to $100 on Select Power Equipment! | Now through Nov. 30, 2026",
             "button_label": "SHOP ECHO",
             "link": "shopify://collections/echo-national-sales-event",
             "button_style_secondary": false,
@@ -48,35 +31,17 @@
             "color_scheme": "scheme-3"
           }
         },
-        "slide_VJ3ktV": {
+        "slide_hif4Pf": {
           "type": "slide",
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/redmax-15off-fleet-of-one_slide_a.jpg",
             "image_overlay_opacity": 40,
-            "heading": "<strong>RedMax Fall Into Savings Event</strong>",
+            "heading": "<strong>RedMax Fleet Week</strong>",
             "heading_size": "h1",
-            "subheading": "Save 15% OFF MSRP on select RedMax Leaf Blowers! | Now thru Sept. 30, 2026",
-            "button_label": "SHOP REDMAX",
-            "link": "shopify://collections/redmax-fall-into-savings",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "middle-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
-        "slide_N3884K": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/lc20_4758s-zm-4000-myride-PH_DSC2920_proof.jpg",
-            "image_overlay_opacity": 30,
-            "heading": "<strong>0% Financing on Select Z Master 4000 Models</strong>",
-            "heading_size": "h1",
-            "subheading": "Special 0% for 42 month financing or $650 off select Z Master 4000 models. Now through 10/31/2026",
+            "subheading": "Save up to 15% off on In-Stock RedMax handheld products! Valid November 6-14, 2026",
             "button_label": "SHOP NOW",
-            "link": "https://russopower.com/products/toro-72513-grandstand-60-in-stand-on-mower?_pos=3&_psq=72513&_ss=e&_v=1.0",
+            "link": "shopify://collections/redmax-fleet-week",
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "bottom-right",
@@ -85,16 +50,52 @@
             "color_scheme": "scheme-3"
           }
         },
-        "slide_8AYhjw": {
+        "slide_rc3f4z": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/TrailerFleet10_1.png",
-            "image_overlay_opacity": 40,
-            "heading": "<strong>Power Your Business with a Smarter Fleet</strong>",
+            "image": "shopify://shop_images/Hainesville-11.13-11-2.jpg",
+            "image_overlay_opacity": 30,
+            "heading": "<strong>The Salt You Trust. The Quality You Count On.</strong>",
             "heading_size": "h1",
-            "subheading": "Unlock commercial discounts and additional benefits with the Russo Power Fleet Program and keep your crew moving throughout the season!",
+            "subheading": "Don't get caught empty-handed when the first flakes fall! Contact us today!",
+            "button_label": "Let's Salt About It!",
+            "link": "shopify://pages/russo-salt-supply",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
+        "slide_Mephzj": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/CO15_3216s_SN_36003_loc_04--9467_alt_proof.jpg",
+            "image_overlay_opacity": 30,
+            "heading": "<strong>Winter Ready. SnowMaster Powered.</strong>",
+            "heading_size": "h1",
+            "subheading": "Save $150 Off select Gas SnowMaster models! Now through November 30, 2026!",
+            "button_label": "SHOP TORO",
+            "link": "shopify://products/toro-snowmaster-824-qxe-36003-24-in-snow-blower",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
+        "slide_FDEPH7": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Service-12.jpg",
+            "image_overlay_opacity": 30,
+            "heading": "<strong>Don't Get Left In The Cold!</strong>",
+            "heading_size": "h1",
+            "subheading": "Schedule your snow blower tune up today to make sure its ready for the first snowflake!",
             "button_label": "LEARN MORE",
-            "link": "shopify://pages/power-fleet-program",
+            "link": "shopify://pages/service-department",
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "bottom-right",
@@ -103,16 +104,17 @@
             "color_scheme": "scheme-3"
           }
         },
-        "slide_hJGYwx": {
+        "slide_RQaEFN": {
           "type": "slide",
+          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/BeltsValpo_1.jpg",
-            "image_overlay_opacity": 50,
-            "heading": "<strong>Don't Let a Snapped Belt Stall Your Crew!</strong>",
+            "image": "shopify://shop_images/OnlineUsedAuction.jpg",
+            "image_overlay_opacity": 30,
+            "heading": "<strong>Online Used Equipment Auction</strong>",
             "heading_size": "h1",
-            "subheading": "Shop Essential Belts & Parts Today!",
-            "button_label": "SHOP MOWER PARTS",
-            "link": "shopify://collections/lawn-mower-parts",
+            "subheading": "October 14, 2026 | Click below to view our lots and bid!",
+            "button_label": "BID ONLINE",
+            "link": "https://www.proxibid.com/Obenauf-Auction-Service-Inc/Russo-Used-Landscape-Equipment-Auction/event-catalog/302027",
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "bottom-right",
@@ -139,24 +141,6 @@
             "color_scheme": "scheme-3"
           }
         },
-        "slide_Mephzj": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Russo-KentuckyBluegrass.jpg",
-            "image_overlay_opacity": 30,
-            "heading": "<strong>Step 4: Late Summer / Early Fall</strong>",
-            "heading_size": "h1",
-            "subheading": "Late Summer feeding or Weed & Feed",
-            "button_label": "LEARN MORE",
-            "link": "shopify://pages/5-step-lawn-program",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "middle-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
         "slide_GwVcWP": {
           "type": "slide",
           "settings": {
@@ -175,16 +159,52 @@
             "color_scheme": "scheme-3"
           }
         },
+        "slide_hJGYwx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Snow-Blower-Paddles.jpg",
+            "image_overlay_opacity": 50,
+            "heading": "<strong>Is Your Snow Blower Ready?</strong>",
+            "heading_size": "h1",
+            "subheading": "Don't get snowed in! We have the parts you need to keep you powering through winter!",
+            "button_label": "SHOP SNOW BLOWER PARTS",
+            "link": "shopify://collections/snow-blower-parts",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
+        "slide_8AYhjw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/TrailerFleet10_1.png",
+            "image_overlay_opacity": 40,
+            "heading": "<strong>Power Your Business with a Smarter Fleet</strong>",
+            "heading_size": "h1",
+            "subheading": "Unlock commercial discounts and additional benefits with the Russo Power Fleet Program and keep your crew moving throughout the season!",
+            "button_label": "LEARN MORE",
+            "link": "shopify://pages/power-fleet-program",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
         "slide_hfmrxN": {
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/Trailer_Elgin_1.jpg",
             "image_overlay_opacity": 30,
-            "heading": "<strong>Haul More. Mow More. Earn More.</strong>",
+            "heading": "<strong>Trailer Blowout Sale!</strong>",
             "heading_size": "h1",
-            "subheading": "Trailers That Work as Hard as Your Crew.",
-            "button_label": "BROWSE IN-STOCK TRAILERS",
-            "link": "shopify://collections/trailers",
+            "subheading": "...we ordered too many!",
+            "button_label": "BROWSE TRAILERS",
+            "link": "shopify://collections/trailer-blowout-sale",
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "bottom-right",
@@ -214,15 +234,16 @@
         }
       },
       "block_order": [
-        "slide_rc3f4z",
         "slide_K76BnM",
-        "slide_VJ3ktV",
-        "slide_N3884K",
-        "slide_8AYhjw",
-        "slide_hJGYwx",
-        "slide_xTxXVX",
+        "slide_hif4Pf",
+        "slide_rc3f4z",
         "slide_Mephzj",
+        "slide_FDEPH7",
+        "slide_RQaEFN",
+        "slide_xTxXVX",
         "slide_GwVcWP",
+        "slide_hJGYwx",
+        "slide_8AYhjw",
         "slide_hfmrxN",
         "slide_UfWBDB"
       ],
@@ -235,7 +256,7 @@
         "slide_height": "small",
         "slider_visual": "dots",
         "auto_rotate": true,
-        "change_slides_speed": 5,
+        "change_slides_speed": 9,
         "image_behavior": "none",
         "show_text_below": false,
         "accessibility_info": "Slideshow about our brand"
@@ -262,16 +283,16 @@
             "collection": "stihl"
           }
         },
+        "collection_dGYgnp": {
+          "type": "collection",
+          "settings": {
+            "collection": "exmark"
+          }
+        },
         "collection_tPJGAn": {
           "type": "collection",
           "settings": {
             "collection": "stinger-equipment"
-          }
-        },
-        "collection_3CwPhm": {
-          "type": "collection",
-          "settings": {
-            "collection": "redmax"
           }
         },
         "collection_ErLjtD": {
@@ -286,22 +307,16 @@
             "collection": "wright"
           }
         },
-        "collection_dGYgnp": {
-          "type": "collection",
-          "settings": {
-            "collection": "exmark"
-          }
-        },
-        "collection_CLPpwt": {
-          "type": "collection",
-          "settings": {
-            "collection": "mean-green"
-          }
-        },
         "collection_MQqNQx": {
           "type": "collection",
           "settings": {
             "collection": "kawasaki-engines"
+          }
+        },
+        "collection_yTjKEh": {
+          "type": "collection",
+          "settings": {
+            "collection": "redmax"
           }
         },
         "collection_YRLCJb": {
@@ -333,13 +348,12 @@
         "collection_VemmLD",
         "collection_Mnci3Y",
         "collection_gWkwPy",
+        "collection_dGYgnp",
         "collection_tPJGAn",
-        "collection_3CwPhm",
         "collection_ErLjtD",
         "collection_RWXBea",
-        "collection_dGYgnp",
-        "collection_CLPpwt",
         "collection_MQqNQx",
+        "collection_yTjKEh",
         "collection_YRLCJb",
         "collection_4tfaTW",
         "collection_hmmeqE",
