@@ -103,24 +103,6 @@
             "color_scheme": "scheme-3"
           }
         },
-        "slide_xTxXVX": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/IMG_5301.heic",
-            "image_overlay_opacity": 20,
-            "heading": "<strong>Ready For A Test Drive?</strong>",
-            "heading_size": "h1",
-            "subheading": "We bring the power to you! Schedule an on-site demo today!",
-            "button_label": "REQUEST A DEMO",
-            "link": "shopify://pages/request-demo",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
         "slide_GwVcWP": {
           "type": "slide",
           "settings": {
@@ -134,6 +116,24 @@
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "middle-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
+        "slide_xTxXVX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5301.heic",
+            "image_overlay_opacity": 20,
+            "heading": "<strong>Ready For A Test Drive?</strong>",
+            "heading_size": "h1",
+            "subheading": "We bring the power to you! Schedule an on-site demo today!",
+            "button_label": "REQUEST A DEMO",
+            "link": "shopify://pages/request-demo",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
             "text_alignment": "right",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-3"
@@ -201,8 +201,8 @@
         "slide_FDEPH7",
         "slide_RQaEFN",
         "slide_hJGYwx",
-        "slide_xTxXVX",
         "slide_GwVcWP",
+        "slide_xTxXVX",
         "slide_8AYhjw",
         "slide_hfmrxN",
         "slide_UfWBDB"
