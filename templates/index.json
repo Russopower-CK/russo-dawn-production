@@ -589,7 +589,7 @@
             "gap": 30,
             "padding": 25,
             "background_color": "#000000",
-            "icon_size": 60,
+            "icon_size": 30,
             "icon_spacing": 15,
             "icon_color": "#cccccc",
             "icon_hover_color": "#be1e2d",
