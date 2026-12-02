@@ -94,7 +94,7 @@
                   {%- if article.excerpt.size > 0 -%}
                     {{ article.excerpt | strip_html }}
                   {%- else -%}
-                    {{ article.content | strip_html }}
+                    {{ article.content | strip_html | truncatewords: 40 }}
                   {%- endif -%}
                 </p>
               {%- endif -%}
@@ -133,7 +133,7 @@
                 {%- if article.excerpt.size > 0 -%}
                   {{ article.excerpt | strip_html }}
                 {%- else -%}
-                  {{ article.content | strip_html }}
+                  {{ article.content | strip_html | truncatewords: 40 }}
                 {%- endif -%}
               </p>
             {%- endif -%}
