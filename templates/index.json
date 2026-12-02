@@ -12,44 +12,6 @@
     "slideshow_9myT39": {
       "type": "slideshow",
       "blocks": {
-        "slide_K76BnM": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/JBP_ECHO_RHC2_HIGH-1750_8ac8c236-608f-4820-8ec3-ee7016c44ee2.jpg",
-            "image_overlay_opacity": 40,
-            "heading": "<strong>Echo National Sales Event!</strong>",
-            "heading_size": "h1",
-            "subheading": "Save up to $100 on Select Power Equipment! | Now through Nov. 30, 2026",
-            "button_label": "SHOP ECHO",
-            "link": "shopify://collections/echo-national-sales-event",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
-        "slide_hif4Pf": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/redmax-15off-fleet-of-one_slide_a.jpg",
-            "image_overlay_opacity": 40,
-            "heading": "<strong>RedMax Fleet Week</strong>",
-            "heading_size": "h1",
-            "subheading": "Save up to 15% off on In-Stock RedMax handheld products! Valid November 6-14, 2026",
-            "button_label": "SHOP NOW",
-            "link": "shopify://collections/redmax-fleet-week",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
         "slide_rc3f4z": {
           "type": "slide",
           "settings": {
@@ -70,15 +32,14 @@
         },
         "slide_Mephzj": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/CO15_3216s_SN_36003_loc_04--9467_alt_proof.jpg",
+            "image": "shopify://shop_images/Toro-Snow-Blower.jpg",
             "image_overlay_opacity": 30,
-            "heading": "<strong>Winter Ready. SnowMaster Powered.</strong>",
+            "heading": "<strong>Snow Happens.</strong>",
             "heading_size": "h1",
-            "subheading": "Save $150 Off select Gas SnowMaster models! Now through November 30, 2026!",
-            "button_label": "SHOP TORO",
-            "link": "shopify://products/toro-snowmaster-824-qxe-36003-24-in-snow-blower",
+            "subheading": "Clear the way for winter with a brand new snow blower!",
+            "button_label": "SHOP SNOW BLOWERS",
+            "link": "shopify://collections/snow-blowers",
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "bottom-right",
@@ -235,8 +196,6 @@
         }
       },
       "block_order": [
-        "slide_K76BnM",
-        "slide_hif4Pf",
         "slide_rc3f4z",
         "slide_Mephzj",
         "slide_FDEPH7",
