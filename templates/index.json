@@ -70,6 +70,7 @@
         },
         "slide_Mephzj": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/CO15_3216s_SN_36003_loc_04--9467_alt_proof.jpg",
             "image_overlay_opacity": 30,
@@ -123,6 +124,24 @@
             "color_scheme": "scheme-3"
           }
         },
+        "slide_hJGYwx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Snow-Blower-Paddles.jpg",
+            "image_overlay_opacity": 50,
+            "heading": "<strong>Is Your Snow Blower Ready?</strong>",
+            "heading_size": "h1",
+            "subheading": "Don't get snowed in! We have the parts you need to keep you powering through winter!",
+            "button_label": "SHOP SNOW BLOWER PARTS",
+            "link": "shopify://collections/snow-blower-parts",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
         "slide_xTxXVX": {
           "type": "slide",
           "settings": {
@@ -154,24 +173,6 @@
             "button_style_secondary": false,
             "show_text_box": true,
             "box_align": "middle-right",
-            "text_alignment": "right",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-3"
-          }
-        },
-        "slide_hJGYwx": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Snow-Blower-Paddles.jpg",
-            "image_overlay_opacity": 50,
-            "heading": "<strong>Is Your Snow Blower Ready?</strong>",
-            "heading_size": "h1",
-            "subheading": "Don't get snowed in! We have the parts you need to keep you powering through winter!",
-            "button_label": "SHOP SNOW BLOWER PARTS",
-            "link": "shopify://collections/snow-blower-parts",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-right",
             "text_alignment": "right",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-3"
@@ -240,9 +241,9 @@
         "slide_Mephzj",
         "slide_FDEPH7",
         "slide_RQaEFN",
+        "slide_hJGYwx",
         "slide_xTxXVX",
         "slide_GwVcWP",
-        "slide_hJGYwx",
         "slide_8AYhjw",
         "slide_hfmrxN",
         "slide_UfWBDB"
