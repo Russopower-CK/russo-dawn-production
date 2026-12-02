@@ -526,7 +526,7 @@
         "mobile_content_alignment": "center",
         "section_color_scheme": "scheme-ad29dc3d-63b3-4b1a-9e1a-3051bcce8d65",
         "row_color_scheme": "scheme-067bd914-d3f5-48a1-8748-057b7b5bba63",
-        "padding_top": 20,
+        "padding_top": 0,
         "padding_bottom": 0
       }
     },
