@@ -1,0 +1,10 @@
+
+body {
+    line-height: var(--russo-body-line-height);
+    letter-spacing: var(--russo-body-letter-spacing);
+}
+
+.rte p {
+    line-height: var(--russo-body-line-height);
+    letter-spacing: var(--russo-body-letter-spacing);
+}

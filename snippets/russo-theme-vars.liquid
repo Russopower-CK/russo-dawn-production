@@ -1,0 +1,9 @@
+{% comment %}
+  use this file to create variables from settings to then be used in stylesheet. Style sheet to reference = russo-base.css.
+{% endcomment %}
+<style>
+  :root{
+        --russo-body-line-height: {{ settings.russo_body_line_height  }};
+        --russo-body-letter-spacing: {{ settings.russo_body_letter_spacing }}px;
+      }
+</style>

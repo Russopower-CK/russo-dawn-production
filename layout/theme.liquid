@@ -259,6 +259,10 @@
     {% endstyle %}
 
     {{ 'base.css' | asset_url | stylesheet_tag }}
+
+    {% render 'russo-theme-vars' %}
+
+    {{ 'russo-base.css' | asset_url | stylesheet_tag }}
     {%- if settings.use_russo_favorites -%}
       {{ 'russo-order-form-buttons.css' | asset_url | stylesheet_tag }}
     {%- endif -%}
