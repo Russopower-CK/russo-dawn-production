@@ -98,9 +98,13 @@
                   {%- endif -%}
                 </p>
               {%- endif -%}
-              <a href="{{ article.url }}" class="link">
-              Read now <span aria-hidden="true">›</span>
-              </a>
+            <a
+            href="{{ article.url }}"
+            class="link"
+            style="text-decoration: none;"
+            >
+            Read now <span aria-hidden="true">›</span>
+            </a>
               <div class="article-card__footer">
                 {%- if article.comments_count > 0 and blog.comments_enabled? -%}
                   <span>{{ 'blogs.article.comments' | t: count: article.comments_count }}</span>
@@ -140,7 +144,11 @@
                 {%- endif -%}
               </p>
             {%- endif -%}
-            <a href="{{ article.url }}" class="link">
+            <a
+            href="{{ article.url }}"
+            class="link"
+            style="text-decoration: none;"
+            >
             Read now <span aria-hidden="true">›</span>
             </a>
             <div class="article-card__footer">
