@@ -104,9 +104,15 @@
   font-weight: 700;
   font-size: var(--font-size-body);
   display: inline-block;
-  width: calc(100% - (8px + 0.3125rem));
+  width: auto;
   vertical-align: top;
   color: var(--russo-red-dark);
+}.article--pagination-item-right > a {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 0.3125rem;
+  text-decoration: none;
 }
 .article--pagination .article--pagination-title {
   font-style: italic;
@@ -140,6 +146,9 @@
 }
 .article--pagination .article--pagination-chevron-left svg {
   transform: rotate(90deg);
+}
+.article--pagination-chevron-right svg{
+  transform: rotate(-90deg);
 }
 
 .article-template__social-sharing + header,
