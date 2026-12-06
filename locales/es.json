@@ -648,5 +648,14 @@
       "kilometers": "km",
       "miles": "mi"
     }
+  },
+  "shopify": {
+    "checkout": {
+      "payment": {
+        "pending_payment": {
+          "open_test_payment": "Abrir pago de prueba"
+        }
+      }
+    }
   }
 }
