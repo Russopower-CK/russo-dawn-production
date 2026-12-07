@@ -1,0 +1,38 @@
+{%- comment -%}
+  Renders product JSON-LD structured data with BackOrder availability
+  for tracked variants at <= 0 inventory with continue selling enabled.
+
+  Accepts:
+  - product: {Object} Product Liquid object (required)
+
+  Old Method replaced was:
+    <script type="application/ld+json">
+        {{ product | structured_data }}
+    </script>
+  Usage:
+  {% render 'russo-structured-product-data', product: product %}
+{%- endcomment -%}
+
+{%- if product != blank -%}
+  {%- capture product_schema -%}
+    {{ product | structured_data }}
+  {%- endcapture -%}
+
+  {%- for variant in product.variants -%}
+    {%- if variant.inventory_management == 'shopify'
+      and variant.inventory_quantity <= 0
+      and variant.inventory_policy == 'continue'
+    -%}
+      {%- assign variant_marker = 'variant=' | append: variant.id | append: '#offer' -%}
+      {%- assign schema_parts = product_schema | split: variant_marker -%}
+      {%- if schema_parts.size == 2 -%}
+        {%- assign updated_tail = schema_parts[1] | replace_first: 'schema.org\/InStock', 'schema.org\/BackOrder' -%}
+        {%- assign product_schema = schema_parts[0] | append: variant_marker | append: updated_tail -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+
+  <script type="application/ld+json">
+    {{ product_schema }}
+  </script>
+{%- endif -%}
