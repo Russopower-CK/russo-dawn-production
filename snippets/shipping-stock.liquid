@@ -91,7 +91,7 @@
 </style>
 <div class="product__inventory_status">
   <div class="shipping-stock">
-    <p
+    <div
       class="product__inventory{% if block.settings.text_style == 'uppercase' %} caption{% elsif block.settings.text_style == 'subtitle' %} subtitle {%else%} caption{% endif %}{% if product.selected_or_first_available_variant.inventory_management != 'shopify' %} visibility-hidden{% endif %}"
       {{ block.shopify_attributes }}
       id="Inventory-{{ section.id }}"
@@ -159,7 +159,7 @@
           Pickup Only
         {%- endunless -%}
       {%- endif -%}
-    </p>
+    </div>
   </div>
 
   {% if showpickup %}
