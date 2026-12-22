@@ -30,6 +30,24 @@
             "color_scheme": "scheme-3"
           }
         },
+        "slide_7VpQ8Y": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/SNO-Product-Hero-Spreader-Truck-Tailgate-Pro.jpg",
+            "image_overlay_opacity": 30,
+            "heading": "<strong>Spread Smarter, Not Harder.</strong>",
+            "heading_size": "h1",
+            "subheading": "It's time to make your mark with SnowEx this winter!&nbsp;",
+            "button_label": "Shop SnowEx",
+            "link": "shopify://collections/snowex",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "bottom-right",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-3"
+          }
+        },
         "slide_Mephzj": {
           "type": "slide",
           "settings": {
@@ -197,6 +215,7 @@
       },
       "block_order": [
         "slide_rc3f4z",
+        "slide_7VpQ8Y",
         "slide_Mephzj",
         "slide_FDEPH7",
         "slide_RQaEFN",
