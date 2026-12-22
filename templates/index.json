@@ -32,6 +32,7 @@
         },
         "slide_7VpQ8Y": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/SNO-Product-Hero-Spreader-Truck-Tailgate-Pro.jpg",
             "image_overlay_opacity": 30,
