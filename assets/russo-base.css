@@ -21,6 +21,7 @@ body:has(.header-search-mobile details[open]) .announcement-bar-section {
   bottom: auto;
 }
 
+
 .header-search-mobile .search-modal__content {
   height: auto;
   padding: 1rem 5rem 1rem 1rem;
@@ -28,4 +29,17 @@ body:has(.header-search-mobile details[open]) .announcement-bar-section {
 /*make background white vs transparent*/
 .header-search-mobile details[open] .modal-overlay::after {
   background-color: white;
+}
+
+
+  /*
+    for small screens
+   */
+@media screen and (max-width: 749px) {
+
+    /*center the image in the footer on mobile*/
+    .footer-block__image-wrapper{
+        align-self: center;
+        margin-bottom: 0 !important;
+    }
 }
