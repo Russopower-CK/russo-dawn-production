@@ -11,6 +11,7 @@
   "sections": {
     "banner": {
       "type": "main-collection-banner",
+      "disabled": true,
       "settings": {
         "show_collection_description": true,
         "show_collection_image": true,
@@ -19,6 +20,7 @@
     },
     "product-grid": {
       "type": "main-collection-product-grid",
+      "disabled": true,
       "settings": {
         "products_per_page": 24,
         "columns_desktop": 4,
@@ -41,6 +43,7 @@
     },
     "recently_viewed_dRWrXf": {
       "type": "recently-viewed",
+      "disabled": true,
       "name": "Russo Recently Viewed",
       "settings": {
         "heading": "Recently viewed",
@@ -53,26 +56,26 @@
     "pf-0396d041": {
       "type": "pf-0396d041",
       "settings": {
-        "pf_2f0d15f7_value": "Since 1997, SnowEx® – a brand of TrynEx International – has established a tradition of innovation, introducing many of the industry’s most productive and popular ice control products. Headquartered in a state-of-the-art facility in Madison Heights, Michigan, SnowEx offers the most extensive line of sand/salt spreaders and brine sprayers, as well as an array of related equipment. In 2015, the company expanded its product portfolio when it launched a full line of snow plows, ranging from commercial-duty plows to personal-use plows.<br><br>SnowEx is proud to be a part of Douglas Dynamics, North America’s premier manufacturer and upfitter of commercial vehicle attachments and equipment and home to the most trusted brands in the industry. For more than 70 years, the Company has been innovating products that not only enable people to perform their jobs more efficiently and effectively, but also enable businesses to increase profitability.",
-        "pf_7d83d500_value": "SnowEx&nbsp;Parts: <a href=\"/collections/snowex-parts-supplies\" target=\"_self\">All SnowEx&nbsp;Parts &amp; Supplies</a> | <a href=\"/collections/spreader-parts-accessories?filter.p.vendor=SnowEx\" target=\"_self\">Spreader&nbsp;Parts</a> | <a href=\"/collections/sprayer-parts-accessories?filter.p.vendor=SnowEx\" target=\"_self\">Sprayer Parts</a> | <a href=\"/collections/snow-plow-parts?filter.p.vendor=SnowEx\" target=\"_self\">Snow Plow Parts</a>",
+        "pf_3aa705a6_alt": "SnowEx",
         "pf_b2edb1d8_value": "<a href=\"/collections/salt-spreaders?filter.p.vendor=SnowEx\" target=\"_self\"></a>SnowEx&nbsp;Equipment: <a href=\"/collections/salt-spreaders?filter.p.vendor=SnowEx\" target=\"_self\">Spreaders</a> | <a href=\"/collections/de-icing-sprayers?filter.p.vendor=SnowEx\" target=\"_self\">Sprayers</a> | <a href=\"/collections/power-brooms?filter.p.vendor=SnowEx\" target=\"_self\">Power Broom</a>",
+        "pf_7d83d500_value": "SnowEx&nbsp;Parts: <a href=\"/collections/snowex-parts-supplies\" target=\"_self\">All SnowEx&nbsp;Parts &amp; Supplies</a> | <a href=\"/collections/spreader-parts-accessories?filter.p.vendor=SnowEx\" target=\"_self\">Spreader&nbsp;Parts</a> | <a href=\"/collections/sprayer-parts-accessories?filter.p.vendor=SnowEx\" target=\"_self\">Sprayer Parts</a> | <a href=\"/collections/snow-plow-parts?filter.p.vendor=SnowEx\" target=\"_self\">Snow Plow Parts</a>",
+        "pf_c46a923f_value": "Salt&nbsp;Spreaders",
         "pf_f4be7207_value": "The SnowEx&nbsp;spreader line offers hopper, tailgate, in-bed and tow-behind models for a wide range truck applications, dump beds, UTVs, and tractors. Featuring both poly and stainless steel options, there’s sure to be a SnowEx spreader to fit your vehicle and job specifications.&nbsp;<br>",
-        "pf_2fb95cc8_value": "The SnowEx line of liquid sprayers puts you at the forefront of anti-icing and deicing technology with a full line of liquid sprayers that come in a multitude of sizes to accommodate UTVs and a wide range of trucks.&nbsp;<br>",
+        "pf_182df9dc_value": "Shop&nbsp;Salt Spreaders",
+        "pf_255a1600_value": "Sidewalk Tools",
         "pf_fa3140a9_value": "Walk-behind sidewalk products—including walk-behind spreaders, sprayers, and storage containers— provide sidewalk crews with quick and efficient removal of snow and ice on sidewalks, stairs and smaller spaces. <br>",
         "pf_6e2c1c53_value": "Shop All SnowEx&nbsp;Sidewalk Tools<br>",
-        "pf_13d69863_value": "SnowEx® Renegade™ Poly Hopper Spreader",
-        "pf_c2470044_value": "Basics with Brian | Hopper Spreaders",
-        "pf_a8a373fa_value": "Shop All SnowEx&nbsp;Parts<br>",
-        "pf_76d20111_value": "Basics with Brian | Tailgates",
-        "pf_3ea857e0_value": "Shop&nbsp;De-Icing Sprayers",
-        "pf_182df9dc_value": "Shop&nbsp;Salt Spreaders",
-        "pf_a1bac9b6_value": "Shop SnowEx&nbsp;Parts",
-        "pf_c46a923f_value": "Salt&nbsp;Spreaders",
-        "pf_0233bac1_value": "SnowEx&nbsp;Videos",
         "pf_5f903f90_value": "Liquid Sprayers",
-        "pf_255a1600_value": "Sidewalk Tools",
+        "pf_2fb95cc8_value": "The SnowEx line of liquid sprayers puts you at the forefront of anti-icing and deicing technology with a full line of liquid sprayers that come in a multitude of sizes to accommodate UTVs and a wide range of trucks.&nbsp;<br>",
+        "pf_3ea857e0_value": "Shop&nbsp;De-Icing Sprayers",
+        "pf_0233bac1_value": "SnowEx&nbsp;Videos",
+        "pf_13d69863_value": "SnowEx® Renegade™ Poly Hopper Spreader",
+        "pf_76d20111_value": "Basics with Brian | Tailgates",
+        "pf_c2470044_value": "Basics with Brian | Hopper Spreaders",
+        "pf_a1bac9b6_value": "Shop SnowEx&nbsp;Parts",
+        "pf_a8a373fa_value": "Shop All SnowEx&nbsp;Parts<br>",
         "pf_d252bf7d_value": "About SnowEx",
-        "pf_3aa705a6_alt": "SnowEx"
+        "pf_2f0d15f7_value": "Since 1997, SnowEx® – a brand of TrynEx International – has established a tradition of innovation, introducing many of the industry’s most productive and popular ice control products. Headquartered in a state-of-the-art facility in Madison Heights, Michigan, SnowEx offers the most extensive line of sand/salt spreaders and brine sprayers, as well as an array of related equipment. In 2015, the company expanded its product portfolio when it launched a full line of snow plows, ranging from commercial-duty plows to personal-use plows.<br><br>SnowEx is proud to be a part of Douglas Dynamics, North America’s premier manufacturer and upfitter of commercial vehicle attachments and equipment and home to the most trusted brands in the industry. For more than 70 years, the Company has been innovating products that not only enable people to perform their jobs more efficiently and effectively, but also enable businesses to increase profitability."
       }
     }
   },
