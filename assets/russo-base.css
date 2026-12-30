@@ -8,3 +8,24 @@ body {
     line-height: var(--russo-body-line-height);
     letter-spacing: var(--russo-body-letter-spacing);
 }
+
+/*hide announcement bar when mobile search opens CK*/
+body:has(.header-search-mobile details[open]) .announcement-bar-section {
+  display: none;
+}
+
+/*shrink the mobile search header to be size of the input*/
+.header-search-mobile .search-modal {
+  height: auto;
+  min-height: 0;
+  bottom: auto;
+}
+
+.header-search-mobile .search-modal__content {
+  height: auto;
+  padding: 1rem 5rem 1rem 1rem;
+}
+/*make background white vs transparent*/
+.header-search-mobile details[open] .modal-overlay::after {
+  background-color: white;
+}
