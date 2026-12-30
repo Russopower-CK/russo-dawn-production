@@ -25,7 +25,7 @@
       </span>
     </summary>
     <div
-      class="search-modal modal__content gradient"
+      class="search-modal modal__content gradient color-{{ section.settings.menu_color_scheme | default: 'scheme-1' }}"
       role="dialog"
       aria-modal="true"
       aria-label="{{ 'general.search.search' | t }}"
@@ -95,14 +95,203 @@
         {%- endif -%}
         <button
           type="button"
-          class="search-modal__close-button modal__close-button link link--text focus-inset"
-          aria-label="{{ 'accessibility.close' | t }}"
+          class="search-modal__close-button search-modal__cancel modal__close-button link link--text focus-inset"
         >
-          <span class="svg-wrapper">
-            {{- 'icon-close.svg' | inline_asset_content -}}
-          </span>
+          Cancel
         </button>
       </div>
     </div>
   </details>
 </details-modal>
+
+{%- style -%}
+  /* Russo-style mobile search: icon beside the menu button, full-screen takeover panel */
+  @media screen and (max-width: 749px) {
+    .header-left > header-drawer {
+      order: -2;
+    }
+
+    .header-left > .header-search-wrapper {
+      order: -1;
+    }
+
+    .header--mobile-center .header-left .header__heading {
+      padding-left: 0;
+      padding-right: 4.4rem;
+    }
+
+    /* Lift the header above the announcement bar while the search panel is open */
+    .section-header:has(.header-search-mobile details[open]),
+    body:has(.header-search-mobile details[open]) .section-header {
+      z-index: 1001 !important;
+    }
+
+    .header-search-mobile details[open] > .search-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: block;
+      height: 100%;
+      min-height: 0;
+      border: 0;
+      background: rgb(var(--color-background));
+      color: rgb(var(--color-foreground));
+      animation: none;
+    }
+
+    .header-search-mobile details[open] .modal-overlay,
+    .header-search-mobile details[open] .modal-overlay::after {
+      display: none;
+    }
+
+    .header-search-mobile .search-modal__content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      align-content: flex-start;
+      height: 100%;
+      padding: 1.2rem 1.2rem 0;
+      top: 0;
+      bottom: auto;
+      box-shadow: 0 0 2rem 0.3rem rgba(var(--color-foreground), 0.11);
+    }
+
+    .header-search-mobile details[open] .search-modal__content {
+      animation: russoSearchTakeover 350ms cubic-bezier(0.6, 0.05, 0.01, 0.99);
+    }
+
+    .header-search-mobile .search-modal__form {
+      flex: 1 1 0;
+      min-width: 0;
+      max-width: none;
+    }
+
+    .header-search-mobile .search-modal .field {
+      min-width: 0;
+    }
+
+    .header-search-mobile .search-modal .field::before,
+    .header-search-mobile .search-modal .field::after {
+      display: none;
+    }
+
+    .header-search-mobile .search-modal .field__label {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+    }
+
+    .header-search-mobile .search-modal .search__input.field__input {
+      height: 4.6rem;
+      padding: 0 4.4rem 0 1.4rem !important;
+      font-size: 1.6rem;
+      color: rgb(var(--color-foreground));
+      background: rgb(var(--color-background));
+      border: 0.1rem solid rgba(var(--color-foreground), 0.2);
+      border-radius: 0.4rem;
+      box-shadow: 0 0.2rem 0.3rem rgba(var(--color-foreground), 0.11);
+      transition: border-color 100ms ease, box-shadow 100ms ease;
+    }
+
+    .header-search-mobile .search-modal .search__input.field__input:focus {
+      border-color: rgba(var(--color-foreground), 0.35);
+      box-shadow: 0 0.3rem 0.7rem rgba(var(--color-foreground), 0.16);
+      outline: none;
+    }
+
+    .header-search-mobile .search-modal .search__input::placeholder {
+      opacity: 1;
+      color: rgba(var(--color-foreground), 0.55);
+      font-size: 1.6rem;
+    }
+
+    .header-search-mobile .search-modal .search__button {
+      display: none;
+    }
+
+    .header-search-mobile .search-modal .reset__button.field__button {
+      top: 50%;
+      right: 0.6rem;
+      width: 3.4rem;
+      height: 3.4rem;
+      transform: translateY(-50%);
+      background: transparent !important;
+      color: rgba(var(--color-foreground), 0.55) !important;
+      box-shadow: none;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    .header-search-mobile .search-modal .reset__button.hidden {
+      display: none;
+    }
+
+    .header-search-mobile .search-modal .reset__button::after {
+      display: none !important;
+    }
+
+    .header-search-mobile .search-modal .reset__button .svg-wrapper {
+      width: 2.2rem;
+      height: 2.2rem;
+    }
+
+    .header-search-mobile .search-modal .reset__button circle {
+      display: none;
+    }
+
+    .header-search-mobile .search-modal .reset__button:hover,
+    .header-search-mobile .search-modal .reset__button:focus-visible {
+      color: rgb(var(--color-foreground)) !important;
+      background: rgba(var(--color-foreground), 0.06) !important;
+    }
+
+    .header-search-mobile .search-modal__cancel {
+      position: static;
+      flex: 0 0 auto;
+      width: auto;
+      height: 4.6rem;
+      padding: 0 0.4rem 0 1.5rem;
+      font-size: 1.6rem;
+      font-weight: var(--font-body-weight-bold);
+      color: rgb(var(--color-foreground));
+      text-decoration: none;
+    }
+
+    .header-search-mobile div.predictive-search.predictive-search--header {
+      position: fixed !important;
+      max-width: none !important;
+      top: 7rem;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: auto;
+      max-height: none;
+      overflow-y: auto;
+      margin: 0;
+      border: 0;
+      border-top: 0.1rem solid rgba(var(--color-foreground), 0.08);
+      box-shadow: none;
+      background: rgb(var(--color-background));
+    }
+  }
+
+  @keyframes russoSearchTakeover {
+    from {
+      opacity: 0;
+      transform: translateY(40%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .header-search-mobile details[open] .search-modal__content {
+      animation: none;
+    }
+  }
+{%- endstyle -%}
