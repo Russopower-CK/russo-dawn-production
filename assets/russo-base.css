@@ -30,6 +30,24 @@ body:has(.header-search-mobile details[open]) .announcement-bar-section {
 .header-search-mobile details[open] .modal-overlay::after {
   background-color: white;
 }
+#product-hover-panel product-form .quick-add__submit {
+  background-color: var(--russo-red-dark);
+  color: #ffffff;
+}
+
+/* Base outline: Outer ring is transparent, inner ring is your solid red border */
+#product-hover-panel product-form .quick-add__submit::after {
+  box-shadow: 0 0 0 calc(var(--buttons-border-width) + var(--border-offset)) transparent,
+              0 0 0 var(--buttons-border-width) var(--russo-red-dark);
+}
+
+/* Hover pop: Inner red ring expands outward by 1px */
+#product-hover-panel product-form .quick-add__submit:not([disabled]):hover::after {
+  box-shadow: 0 0 0 calc(var(--buttons-border-width) + var(--border-offset)) transparent,
+              0 0 0 calc(var(--buttons-border-width) + 1px) var(--russo-red-dark);
+}
+
+
 
 
   /*
