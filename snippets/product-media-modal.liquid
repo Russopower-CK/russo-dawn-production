@@ -9,7 +9,13 @@
   {% render 'product-media-modal' %}
 {% endcomment %}
 
-<product-modal id="ProductModal-{{ section.id }}" class="product-media-modal media-modal">
+{{ 'product-lightbox.css' | asset_url | stylesheet_tag }}
+
+<product-modal
+  id="ProductModal-{{ section.id }}"
+  class="product-media-modal media-modal product-lightbox"
+  data-thumb-label="{{ 'products.product.media.load_image' | t: index: '__index__' | escape }}"
+>
   <div
     class="product-media-modal__dialog color-{{ section.settings.color_scheme }} gradient"
     role="dialog"
@@ -24,6 +30,34 @@
       aria-label="{{ 'accessibility.close' | t }}"
     >
       {{ 'icon-close.svg' | inline_asset_content }}
+    </button>
+
+    <ul
+      class="product-lightbox__thumbs"
+      data-lightbox-thumbs
+      aria-label="Product media thumbnails"
+    ></ul>
+
+    <button
+      type="button"
+      class="product-lightbox__arrow product-lightbox__arrow--prev"
+      aria-label="{{ 'general.slider.previous_slide' | t }}"
+      data-lightbox-prev
+    >
+      <span class="svg-wrapper">
+        {{ 'icon-arrow.svg' | inline_asset_content }}
+      </span>
+    </button>
+
+    <button
+      type="button"
+      class="product-lightbox__arrow product-lightbox__arrow--next"
+      aria-label="{{ 'general.slider.next_slide' | t }}"
+      data-lightbox-next
+    >
+      <span class="svg-wrapper">
+        {{ 'icon-arrow.svg' | inline_asset_content }}
+      </span>
     </button>
 
     <div
